@@ -1,0 +1,25 @@
+Package: pairedAlloc
+Title: Allocation for Matched Experiments with Optional Second Specimens
+Version: 0.1.0
+Authors@R: c(
+    person("Marllon Fernando Soares dos", "Santos", , "marllons@ucr.edu", role = c("aut", "cre")),
+    person("Caroline Elizabeth Eberlein", "Baquedano", role = "aut"),
+    person("Dwillian Firmiano", "Cunha", role = "aut"),
+    person("Mary Lu", "Arpaia", role = "aut"),
+    person("Bao-Lam", "Huynh", role = "aut"),
+    person("Idemauro Antonio Rodrigues de", "Lara", role = "aut")
+  )
+Description: Calculates exact McNemar statistical power, minimum exclusive
+    detection yields, equal-cost exchange thresholds, and least-cost balanced
+    allocations for matched-pair experiments in which an optional secondary
+    specimen can be assayed on a subset of pairs. Implements methods based on
+    Poisson binomial sums, stochastic ordering, and bivariate discordance
+    recursions with no external runtime dependencies beyond base R.
+License: MIT + file LICENSE
+Encoding: UTF-8
+Roxygen: list(markdown = TRUE)
+RoxygenNote: 7.3.2
+Depends: R (>= 4.1.0)
+Imports: stats
+Suggests: testthat (>= 3.0.0)
+Config/testthat/edition: 3
